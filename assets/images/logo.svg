@@ -1,0 +1,31 @@
+<svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon/Symbol -->
+  <g id="logo-icon">
+    <!-- Outer hexagon -->
+    <path d="M20 4L28 9V19L20 24L12 19V9L20 4Z" stroke="#0066ff" stroke-width="2" fill="none"/>
+    <!-- Inner circuit pattern -->
+    <circle cx="20" cy="14" r="2" fill="#0066ff"/>
+    <line x1="20" y1="16" x2="20" y2="20" stroke="#0066ff" stroke-width="1.5"/>
+    <line x1="16" y1="14" x2="18" y2="14" stroke="#0066ff" stroke-width="1.5"/>
+    <line x1="22" y1="14" x2="24" y2="14" stroke="#0066ff" stroke-width="1.5"/>
+    <!-- Bottom nodes -->
+    <circle cx="16" cy="20" r="1.5" fill="#0066ff"/>
+    <circle cx="20" cy="20" r="1.5" fill="#0066ff"/>
+    <circle cx="24" cy="20" r="1.5" fill="#0066ff"/>
+  </g>
+  
+  <!-- Text -->
+  <g id="logo-text">
+    <text x="38" y="21" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="1">
+      LOGIC
+    </text>
+    <text x="38" y="21" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="1">
+      <tspan fill="#ffffff">LOGIC</tspan><tspan fill="#0066ff">LOOMS</tspan>
+    </text>
+  </g>
+  
+  <!-- Tagline (optional, smaller) -->
+  <text x="38" y="32" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="400" fill="#808080" letter-spacing="1">
+    FULLSTACK DEVELOPMENT
+  </text>
+</svg>

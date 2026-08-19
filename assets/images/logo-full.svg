@@ -1,0 +1,15 @@
+<svg width="220" height="54" viewBox="0 0 220 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="logo-mark" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 43V10h8v25h25v8H9Z" fill="#0A8CFF" stroke="#0A8CFF" stroke-width="2"/>
+    <path d="M22 35V17h8v10h12v8H22Z" fill="#39C6FF" stroke="#39C6FF" stroke-width="2"/>
+    <path d="M9 10h8M17 18h5M30 17h8M38 27h7" stroke="#D7F2FF" stroke-width="2"/>
+    <circle cx="9" cy="10" r="2.5" fill="#D7F2FF" stroke="none"/>
+    <circle cx="45" cy="27" r="2.5" fill="#D7F2FF" stroke="none"/>
+  </g>
+  <text x="55" y="27" font-family="'Inter', 'Arial', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">
+    <tspan fill="#F5F9FF">Logic</tspan><tspan fill="#21A8FF">Looms</tspan>
+  </text>
+  <text x="56" y="42" font-family="'Inter', 'Arial', sans-serif" font-size="8.5" font-weight="600" fill="#8FA8C8" letter-spacing="1.2">
+    BUILD · ARCHITECT · SCALE
+  </text>
+</svg>
