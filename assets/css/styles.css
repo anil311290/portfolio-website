@@ -1989,3 +1989,49 @@ body {
         justify-content: center;
     }
 }
+/* 2026-12-22: company link, server/DevOps expertise, link to full case studies */
+.hero-company {
+    margin: -4px 0 16px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.hero-company a,
+.expertise-content p a,
+.about-me-text p a,
+.portfolio-more a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.hero-company a:hover,
+.expertise-content p a:hover,
+.about-me-text p a:hover,
+.portfolio-more a:hover {
+    text-decoration: underline;
+}
+
+.hero-pills span:nth-child(6) b { color: #2fd68f; }
+
+.expertise-card:nth-child(4) .expertise-image {
+    background-image: url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&h=600&fit=crop');
+}
+
+.expertise-content p a {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+@media (min-width: 1025px) {
+    .expertise-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.portfolio-more {
+    margin: 24px auto 0;
+    max-width: 760px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 15px;
+}
