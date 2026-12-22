@@ -10,9 +10,9 @@
     --text: #e8eef8;
     --muted: #93a4be;
     --accent: #3ba4ff;
-    --accent-2: #8b7cff;
+    --accent-2: #2f7cf6;
     --green: #34d399;
-    --grad: linear-gradient(120deg, #38bdf8 0%, #6d8cff 55%, #a78bfa 100%);
+    --grad: linear-gradient(120deg, #4fb3ff 0%, #2f7cf6 100%);
     --radius: 16px;
     --radius-sm: 10px;
     --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.65);
@@ -169,14 +169,15 @@ svg {
 }
 
 .btn--primary {
-    background: linear-gradient(120deg, #2f8fff, #6d6dff);
+    background: #2f7cf6;
     color: #fff;
-    box-shadow: 0 10px 30px -10px rgba(59, 130, 255, 0.7);
+    box-shadow: 0 10px 30px -12px rgba(47, 124, 246, 0.7);
 }
 
 .btn--primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 16px 36px -12px rgba(59, 130, 255, 0.85);
+    background: #3b8bff;
+    box-shadow: 0 16px 36px -12px rgba(47, 124, 246, 0.85);
 }
 
 .btn--ghost {
@@ -324,7 +325,7 @@ svg {
     width: 720px;
     height: 720px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(76, 110, 255, 0.28), transparent 65%);
+    background: radial-gradient(circle, rgba(47, 124, 246, 0.22), transparent 65%);
     pointer-events: none;
 }
 
@@ -445,7 +446,7 @@ svg {
     padding: 6px;
     border-radius: 28px;
     background: var(--grad);
-    box-shadow: 0 40px 90px -30px rgba(76, 110, 255, 0.55);
+    box-shadow: 0 40px 90px -30px rgba(47, 124, 246, 0.45);
     transform: rotate(2deg);
 }
 
@@ -545,7 +546,7 @@ svg {
 }
 
 .float-card .c { color: #6f84a6; }
-.float-card .k { color: #c792ea; }
+.float-card .k { color: #7cc4ff; }
 .float-card .s { color: #9ece6a; }
 
 @keyframes float {
@@ -1032,7 +1033,7 @@ svg {
     padding: 18px 20px;
     border: 1px solid var(--line-strong);
     border-radius: var(--radius);
-    background: linear-gradient(120deg, rgba(59, 164, 255, 0.1), rgba(139, 124, 255, 0.08));
+    background: rgba(59, 164, 255, 0.06);
     transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -1044,7 +1045,7 @@ svg {
 .founder-card__label {
     padding: 4px 10px;
     border-radius: 999px;
-    background: var(--grad);
+    background: #2f7cf6;
     color: #fff;
     font-size: 12px;
     font-weight: 700;
@@ -1107,30 +1108,24 @@ svg {
     align-items: center;
     overflow: hidden;
     padding: 56px;
-    border-radius: 28px;
-    background: linear-gradient(125deg, #1d4ed8 0%, #4f46e5 55%, #7c3aed 100%);
-    box-shadow: 0 40px 90px -40px rgba(79, 70, 229, 0.8);
+    border: 1px solid var(--line-strong);
+    border-radius: 24px;
+    background: linear-gradient(180deg, #0f1b33 0%, #0a1428 100%);
+    box-shadow: var(--shadow);
 }
 
 .cta::before {
     content: '';
     position: absolute;
-    top: -160px;
-    right: -120px;
-    width: 420px;
-    height: 420px;
+    top: -200px;
+    right: -160px;
+    width: 480px;
+    height: 480px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.22), transparent 65%);
+    background: radial-gradient(circle, rgba(47, 124, 246, 0.18), transparent 65%);
     pointer-events: none;
 }
 
-.cta .eyebrow {
-    color: #dbe4ff;
-}
-
-.cta .eyebrow::before {
-    background: #fff;
-}
 
 .cta h2 {
     color: #fff;
@@ -1138,7 +1133,7 @@ svg {
 
 .cta__text > p:not(.eyebrow) {
     margin-top: 16px;
-    color: rgba(255, 255, 255, 0.82);
+    color: var(--muted);
     font-size: 17px;
 }
 
@@ -1153,9 +1148,14 @@ svg {
     align-items: center;
     gap: 14px;
     padding: 14px 16px;
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    border: 1px solid var(--line);
     border-radius: 14px;
-    background: rgba(6, 11, 22, 0.22);
+    background: rgba(255, 255, 255, 0.03);
+    transition: border-color 0.2s ease;
+}
+
+.cta__list li:hover {
+    border-color: rgba(59, 164, 255, 0.45);
 }
 
 .cta__icon {
@@ -1165,8 +1165,8 @@ svg {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: rgba(255, 255, 255, 0.14);
-    color: #fff;
+    background: rgba(59, 164, 255, 0.12);
+    color: var(--accent);
 }
 
 .cta__icon svg {
@@ -1176,7 +1176,7 @@ svg {
 
 .cta__list small {
     display: block;
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--muted);
     font-size: 12px;
 }
 
